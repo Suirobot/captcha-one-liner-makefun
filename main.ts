@@ -11,14 +11,16 @@ import { dirname } from "node:path";
 
 const OUT = "/output/entry.txt";
 
-// The line, beat by beat: a perfectly ordinary CAPTCHA
-// instruction first, then the quiet note that the human has
-// already missed twice, then the sting — a robot somewhere
-// passed this exact test instantly, and felt nothing doing it.
+// The line, beat by beat: the CAPTCHA opens with its usual
+// polite demand, then reports the score like a bored clerk —
+// the human found nine traffic lights, there were six — and
+// closes with the deadpan verdict: the overconfidence is on
+// record, the humanity is not. The joke is the machine's own:
+// it never raises its voice, it just files the paperwork.
 const PARTS = [
-  "Select all squares with traffic lights.",
-  "You've missed two —",
-  "and somewhere a robot just passed this test on its first try and felt nothing.",
+  "Verify you're human: find all the traffic lights.",
+  "You found nine. There were six.",
+  "Confidence noted; humanity still pending.",
 ];
 const LINE = PARTS.join(" ");
 
